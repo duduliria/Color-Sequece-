@@ -1,0 +1,68 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  list-style-type: none;
+}
+
+body {
+  background-color: #f0e7da;
+}
+
+.container {
+  max-width: 960px;
+  padding: 40px 0;
+  margin: 0 auto;
+}
+
+.sequencia-cores {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+}
+
+.cor,
+.cor-jogador {
+  height: 140px;
+  width: 140px;
+  border: 2px solid #000;
+  border-radius: 12px;
+}
+
+.titulo {
+  font-size: 32px;
+  color: #3d3d3d;
+  font-family: cursive;
+  text-align: center;
+  user-select: none;
+  font-weight: lighter;
+  margin: 36px 0;
+}
+
+.sequencia-jogador {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+}
+
+.cores {
+  display: flex;
+  gap: 12px;
+}
+
+.cor-selecionada { 
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    border: 1px solid #000;
+}
+
+.btn-verificar {
+    width: 100%;
+    margin: 16px 0;
+    font-size: 18px;
+    padding: 12px;
+    border: none;
+    text-transform: uppercase;
+    cursor: pointer;
+    background-color: rgb(26, 209, 108);
+}
